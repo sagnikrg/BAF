@@ -1,0 +1,4 @@
+# T6.1.3 (Tony 2026-12-01, simulation plan): L=12, the V1 window points that L=12 lacks, 0 -> 1500 (+7%), 1 realisation per job, theta 0.05.
+# 1605 jobs, one batch. eigen_win.jl. Submit: bash ~/local/BAF/mbl_dtc/T6/submit_T6.1.3_0.05.sh
+# L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
+ 12   0.05   1      1605  4       1  win

@@ -1,0 +1,4 @@
+# T6.1.2 all batches (each has its own job file and submit script in T6/); read by grid_tally.jl. Do not submit this file, use T6/submit_*.sh.
+# L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
+ 10   0.05   20     107   2       1  grid
+ 10   0.15   20     107   2       1  grid
