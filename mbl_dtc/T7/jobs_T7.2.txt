@@ -1,0 +1,11 @@
+# T7.2 (Tony 2026-12-01): L=10 delta (diagonal lists, eigen_win.jl) on the combined grid of every theta (all sizes, T6 epsilons in) where it is not there or planned; 4000 at theta 0, 2000 at the others, +7%.
+# set win, job numbers from 1001. 1177 jobs, ~1914 core-h. Submit: bash ~/local/BAF/mbl_dtc/T7/submit_T7.2.sh
+# L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
+ 10  0.0    20   1214   2  1001  win   t72_theta_0.0.txt
+ 10  0.05   20   1107   2  1001  win   t72_theta_0.05.txt
+ 10  0.1    10   1214   2  1001  win   t72_theta_0.1.txt
+ 10  0.15   20   1107   2  1001  win   t72_theta_0.15.txt
+ 10  0.2    10   1214   2  1001  win   t72_theta_0.2.txt
+ 10  0.25   20   1107   2  1001  win   t72_theta_0.25.txt
+ 10  0.3    20   1107   2  1001  win   t72_theta_0.3.txt
+ 10  0.35   20   1107   2  1001  win   t72_theta_0.35.txt
