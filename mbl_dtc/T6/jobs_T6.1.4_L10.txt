@@ -1,0 +1,9 @@
+# T6.1.4 (Tony 2026-12-01, simulation plan): fine theta windows of T3 extended so that the missing crossings fall inside (set win, jobs from 1, eps/t614_theta_<theta>.txt); L=10, 2000 (+7%), 50 realisations per job, all 6 theta.
+# 258 jobs. eigen_win.jl. Submit: bash ~/local/BAF/mbl_dtc/T6/submit_T6.1.4_L10.sh
+# L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
+ 10  0.025  50   43     2  1  win   t614_theta_0.025.txt
+ 10  0.075  50   43     2  1  win   t614_theta_0.075.txt
+ 10  0.125  50   43     2  1  win   t614_theta_0.125.txt
+ 10  0.175  50   43     2  1  win   t614_theta_0.175.txt
+ 10  0.225  50   43     2  1  win   t614_theta_0.225.txt
+ 10  0.275  50   43     2  1  win   t614_theta_0.275.txt
