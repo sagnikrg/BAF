@@ -1,0 +1,18 @@
+# T6.1.5 (Tony 2026-12-02): fresh L=8 for the L=8 bootstrap bands (NOBAND8): full combined grid of every theta<1 (all sizes),
+# 10 realisations per file, 4000 per point (8000 at theta 0), +7 %. eigen_win.jl, set b8, jobs from 1. 6420 jobs, ~1082 core-h.
+# Submit: bash ~/local/BAF/mbl_dtc/T6/submit_T6.1.5.sh
+# L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
+  8  0.0    10   856    2  1  b8    t615_theta_0.0.txt
+  8  0.025  10   428    2  1  b8    t615_theta_0.025.txt
+  8  0.05   10   428    2  1  b8    t615_theta_0.05.txt
+  8  0.075  10   428    2  1  b8    t615_theta_0.075.txt
+  8  0.1    10   428    2  1  b8    t615_theta_0.1.txt
+  8  0.125  10   428    2  1  b8    t615_theta_0.125.txt
+  8  0.15   10   428    2  1  b8    t615_theta_0.15.txt
+  8  0.175  10   428    2  1  b8    t615_theta_0.175.txt
+  8  0.2    10   428    2  1  b8    t615_theta_0.2.txt
+  8  0.225  10   428    2  1  b8    t615_theta_0.225.txt
+  8  0.25   10   428    2  1  b8    t615_theta_0.25.txt
+  8  0.275  10   428    2  1  b8    t615_theta_0.275.txt
+  8  0.3    10   428    2  1  b8    t615_theta_0.3.txt
+  8  0.35   10   428    2  1  b8    t615_theta_0.35.txt
