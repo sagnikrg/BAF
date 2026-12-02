@@ -16,7 +16,7 @@ mkdir -p "$LB" "$RB"
 : > "$LB/.last"
 declare -A MEM
 
-make_run() {   # $1 = batch
+make_run() {   # $1 = batch, $2 = julia script
 cat <<EOF
 #!/bin/bash
 # one job of batch $1, arguments: L theta itr job eps(: separated) set tag
@@ -38,7 +38,7 @@ lscpu --json | grep "Model name" | awk -F '"' '{print \$8}' > model_name.txt
 module load julia/1.9.4
 
 # the script of this batch and the header
-cp \$BUDDY/batches/$1/eigen_win.jl ./
+cp \$BUDDY/batches/$1/$2 ./
 cp -rf \$BUDDY/BAF/mbl_dtc/.header ./
 
 # set number of threads
@@ -47,9 +47,9 @@ export OMP_NUM_THREADS=1
 export JULIA_NUM_THREADS=1
 
 # Do the real thing here
-julia eigen_win.jl "\$L" "\$th" "\$r" "\$j" "\$eps" "\$set" > julia_\$tag.log 2>&1
+julia $2 "\$L" "\$th" "\$r" "\$j" "\$eps" "\$set" > julia_\$tag.log 2>&1
 ec=\$?; echo "julia exit code \$ec" >> julia_\$tag.log
-rm eigen_win.jl
+rm $2
 
 # Clean up the working directory
 # no log copy to the cluster drive any more (Tony 2026-11-23: its file-number limit); the tail goes to the job's out file in ~/local/batches/<B>/log
@@ -106,8 +106,9 @@ add_job() {
   if [[ -z "${MEM[$B]:-}" ]]; then
     MEM[$B]="$mem/$itr"
     mkdir -p "$d/log" "$RB/$B"
-    cp "$MBL_DIR/eigen_win.jl" "$RB/$B/eigen_win.jl"
-    make_run "$B" > "$d/run.sh"; chmod +x "$d/run.sh"
+    local js=eigen_win.jl; [[ "$set" == b8 || "$set" == testb8 ]] && js=eigen_boot8.jl   # T6.1.5
+    cp "$MBL_DIR/$js" "$RB/$B/$js"
+    make_run "$B" "$js" > "$d/run.sh"; chmod +x "$d/run.sh"
     make_jdl "$B" "$L" "$th" "$mem" "$hours" "$set" > "$d/job.jdl"
     : > "$d/items.txt"
     echo "$B" >> "$LB/.last"

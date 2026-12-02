@@ -1,0 +1,4 @@
+# T6.1.5 BAF test (2026-12-02): 2 jobs (eps index 42, 43 = 0.475, 0.5 at theta 0.1), 100 realisations each,
+# set testb8 (own file names). bash ~/local/BAF/mbl_dtc/BAF.sh T6/jobs_T6.1.5_test.txt
+# L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
+  8  0.1    100   43     2  42 testb8 t615_theta_0.1.txt
