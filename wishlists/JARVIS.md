@@ -97,7 +97,7 @@ Quick ones: J1, J2 (laptop); J3a, J5, J6, J7 (cluster, each at most about 200 co
 - **Memory:** before queuing, the measured peaks of the 2026-11-12 rerun (`condor_history $USER -limit 3000 -af JobBatchName MemoryUsage`) set the requests (x1.3)
 
 ### J11: the fine Ch7 run (Tony 2026-11-17: "fine" 7.7, 7.9, 7.10, about two days at 2000 cores, no BAF test, straight in)
-- **Status:** scripted 2026-11-17, `symmetry_breaking/part.sh <1..4>` with `jobs_fine_p1..p4.txt`, to be queued by Tony one part at a time (download and clear each part's output)
+- **Status:** DONE 2026-11-24 (27171 of 27175 files; 4 L14 realisations left out, Tony), in the thesis figures (Thesis 585309c); was scripted 2026-11-17, `symmetry_breaking/part.sh <1..4>` with `jobs_fine_p1..p4.txt`, to be queued by Tony one part at a time (download and clear each part's output)
 - **p1** L=14 scan to 1000 at theta=0 g=0.05, 0.75, 0.85, 0.9, 0.95 and theta=0.35 g=0.5: 5406 jobs, 1 realisation each, 16 GB, 14 h
 - **p2** L=12 scan to 4000 on g=0.05:0.025:0.95 at theta=0 (37 points; fills the holes of the old points): 6492 jobs of 20, 4 GB, 10 h
 - **p3** L=12 full to 2000 on g=0.05:0.05:0.95 (examples to 5000), kb L=12 at the four examples to 5000: 8615 jobs of 8, 6 GB, 10 h
