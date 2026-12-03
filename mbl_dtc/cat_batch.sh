@@ -106,7 +106,7 @@ add_job() {
   if [[ -z "${MEM[$B]:-}" ]]; then
     MEM[$B]="$mem/$itr"
     mkdir -p "$d/log" "$RB/$B"
-    local js=eigen_win.jl; [[ "$set" == b8 || "$set" == testb8 ]] && js=eigen_boot8.jl   # T6.1.5
+    local js=eigen_win.jl; [[ "$set" == b8 || "$set" == testb8 ]] && js=eigen_boot8.jl   # T7.4 (was T6.1.5)
     cp "$MBL_DIR/$js" "$RB/$B/$js"
     make_run "$B" "$js" > "$d/run.sh"; chmod +x "$d/run.sh"
     make_jdl "$B" "$L" "$th" "$mem" "$hours" "$set" > "$d/job.jdl"

@@ -1,5 +1,5 @@
 #########################################################################
-# T6.1.5 (Tony 2026-12-02): the L=8 bootstrap bands, computed on the cluster.
+# T7.4 (was T6.1.5) (Tony 2026-12-02): the L=8 bootstrap bands, computed on the cluster.
 # One job = one (theta, epsilon) point: all N realisations of the thesis circuit (circuit_dtc, random h), then the
 # full bootstrap of boot_stats.jl (mbl_dtc/code/eigen_signatures) in the job, and only the bands are written.
 #
@@ -125,7 +125,7 @@ attrs["[ENV] Container OS"]="Debian12"
 attrs["[ENV] Number of Threads"]=string(Threads.nthreads())
 attrs["[ENV] Code"]=read(@__FILE__, String)
 attrs["[ENV] Julia Environment"]="julia-1.9.4-08-08-24.tar.gz"
-attrs["METADATA"]="T6.1.5: L=$(L) bootstrap bands of one point of the MBL-DTC unitary (circuit_dtc, random h), theta=$(theta), epsilon=$(epsstr): N realisations, per realisation the mean half chain EE (EE_r) and level spacing ratio (r_r); the full bootstrap (n of n, 2000 resamples, 95 %; kurt/kl/var also n/4) of the mean EE, <r> and of the moments (var, excess kurtosis, D_KL to the Gaussian) and the coarse (8 bins) normalised histograms of the Lazarides diag and pi diag, as boot_stats.jl."
+attrs["METADATA"]="T7.4 (was T6.1.5): L=$(L) bootstrap bands of one point of the MBL-DTC unitary (circuit_dtc, random h), theta=$(theta), epsilon=$(epsstr): N realisations, per realisation the mean half chain EE (EE_r) and level spacing ratio (r_r); the full bootstrap (n of n, 2000 resamples, 95 %; kurt/kl/var also n/4) of the mean EE, <r> and of the moments (var, excess kurtosis, D_KL to the Gaussian) and the coarse (8 bins) normalised histograms of the Lazarides diag and pi diag, as boot_stats.jl."
 attrs["Author"]="Sagnik Ghosh"
 attrs["Cluster"]="BAF"
 attrs["[Parameters] h"]="2pi"

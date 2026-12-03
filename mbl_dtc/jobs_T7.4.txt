@@ -1,8 +1,4 @@
-# T6.1.5 (Tony 2026-12-02): the L=8 bootstrap bands (NOBAND8), computed on the cluster: eigen_boot8.jl, ONE JOB PER EPSILON
-# (job = index in the eps list), all realisations of the point in the job (itr column = N: 4000, 8000 at theta 0, +7 %), the full
-# bootstrap of boot_stats.jl in the job; only the bands + per realisation EE/<r> are written (~0.1 MB per file). Full combined grid
-# of every theta<1. Bands only: the L=8 curves stay as they are (Tony 2026-12-02). set b8, 616 jobs, ~395 core-h.
-# Submit: bash ~/local/BAF/mbl_dtc/T6/submit_T6.1.5.sh   (first the test: T6/jobs_T6.1.5_test.txt)
+# T7.4 (was T6.1.5), read by grid_tally.jl; submit with T7/submit_T7.4.sh
 # L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
   8  0.0    8560  84     2  1  b8    t615_theta_0.0.txt
   8  0.025  4280  23     2  1  b8    t615_theta_0.025.txt

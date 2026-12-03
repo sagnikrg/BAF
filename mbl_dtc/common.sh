@@ -22,7 +22,7 @@ each_job() {
       scr|testscr)       ef="$MBL_DIR/eps/scr.txt" ;;
       v21)               ef="$MBL_DIR/eps/v21_theta_${th}.txt" ;;
       t3)                ef="$MBL_DIR/eps/t3_theta_${th}.txt" ;;
-      b8|testb8)         ef="$MBL_DIR/eps/t615_theta_${th}.txt" ;;   # T6.1.5 (2026-12-02): eigen_boot8.jl, one job per epsilon of the list (job = index), itr = realisations of the point    # T3 fine theta scan (Tony 2026-11-19): 9 eps around each crossing   # V2.1 fine grid of L=14,16 (BAF/mbl_dtc_polfed/eps/v21), full ED at L=12
+      b8|testb8)         ef="$MBL_DIR/eps/t615_theta_${th}.txt" ;;   # T7.4 (was T6.1.5) (2026-12-02): eigen_boot8.jl, one job per epsilon of the list (job = index), itr = realisations of the point    # T3 fine theta scan (Tony 2026-11-19): 9 eps around each crossing   # V2.1 fine grid of L=14,16 (BAF/mbl_dtc_polfed/eps/v21), full ED at L=12
       *) echo "ERROR: set must be win, grid, scr, v21, t3, b8, test, testgrid, testscr or testb8, not $set" >&2; exit 1 ;;
     esac
     [[ -n "${xef:-}" ]] && ef="$MBL_DIR/eps/$xef"
