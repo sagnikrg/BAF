@@ -1,4 +1,4 @@
 # T6.1.2 (Tony 2026-12-01, simulation plan): L=10, the 0.025 grid (41 eps) that L=10 lacks, 0 -> 2000 (+7%), 20 realisations per job, theta 0.15.
 # 107 jobs, one batch. eigen_win.jl. Submit: bash ~/local/BAF/mbl_dtc/T6/submit_T6.1.2_0.15.sh
 # L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
- 10   0.15   20     107   2       1  grid
+ 10   0.15   20     107   4       1  grid

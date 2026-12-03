@@ -1,0 +1,19 @@
+# T7.3.1 (Tony 2026-12-03): the 15 T6.1.4 L=10 jobs missing on E: (removed by BAF: L=10 eigen_win peaks at 2198 MB
+# > the 2 GB request, SYSTEM_PERIODIC_REMOVE). Now 4 GB. Same set/eps files/file names as T6.1.4 (fill the gaps), 50 realisations per job.
+# bash ~/local/BAF/mbl_dtc/T7/submit_T7.3.1.sh
+# L   theta  itr_per_job  njobs(last job)  memory_GB  from  set   [epsfile]
+ 10  0.075  50   32    4  32   win   t614_theta_0.075.txt
+ 10  0.075  50   33    4  33   win   t614_theta_0.075.txt
+ 10  0.075  50   42    4  42   win   t614_theta_0.075.txt
+ 10  0.125  50   1     4  1    win   t614_theta_0.125.txt
+ 10  0.125  50   20    4  20   win   t614_theta_0.125.txt
+ 10  0.125  50   24    4  24   win   t614_theta_0.125.txt
+ 10  0.125  50   28    4  28   win   t614_theta_0.125.txt
+ 10  0.125  50   32    4  32   win   t614_theta_0.125.txt
+ 10  0.125  50   38    4  38   win   t614_theta_0.125.txt
+ 10  0.125  50   41    4  41   win   t614_theta_0.125.txt
+ 10  0.175  50   1     4  1    win   t614_theta_0.175.txt
+ 10  0.175  50   14    4  14   win   t614_theta_0.175.txt
+ 10  0.175  50   31    4  31   win   t614_theta_0.175.txt
+ 10  0.175  50   37    4  37   win   t614_theta_0.175.txt
+ 10  0.275  50   1     4  1    win   t614_theta_0.275.txt
